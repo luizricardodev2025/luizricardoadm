@@ -1,5 +1,5 @@
 # 👋 Hello! Welcome to my Github profile.
-### My name is SeuNomeAqui and my nickname is Luiz Ricardo!
+### My name is Luiz Ricardo!
 
 ##### 🚀 Currently, I am studying and learning about the world of Backend development. 
 ##### 🚀 I am also studying English with private lessons once a week.
